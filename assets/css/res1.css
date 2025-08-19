@@ -1,0 +1,380 @@
+@media (max-width: 768px) {
+  /* Header */
+  .layout__header {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem;
+    position: relative;
+  }
+
+  .header__img {
+    background-color: white;
+    width: 100px;
+    height: 100px;
+    margin: 0;
+    border-radius: 1rem;
+  }
+
+  .logo__icon {
+    height: 70px;
+    width: auto;
+  }
+
+  .header__items {
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    order: 1;
+  }
+
+  /* Botón hamburguesa */
+  .hamburger {
+    display: block;
+    cursor: pointer;
+    margin-right: 1rem;
+  }
+
+  /* Menú responsive */
+  .items__sections {
+    display: none;
+    flex-direction: column;
+    background-color: #333;
+    position: absolute;
+    top: 6rem;
+    left: 0;
+    width: 100%;
+    padding: 1rem 0;
+    align-items: center;
+    gap: 1rem;
+    z-index: 999;
+  }
+
+  .items__sections.show {
+    display: flex;
+  }
+
+  .items__sections > a:hover {
+    color: yellow;
+  }
+
+  /* Hero Section */
+  .main__hero {
+    background: linear-gradient(to bottom,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(76, 76, 76, 0.6) 30%,
+      #000000 100%
+    ), url(../img/fo-hero2.jpg);
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+    padding: 1.5rem 1rem;
+    height: 31rem;
+    text-align: center;
+  }
+
+  .phrase_title {
+    font-size: 4rem;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+
+  .phrase__p {
+    width: 90%;
+    font-size: 2rem;
+    margin: 0 auto;
+    text-align: center;
+    color: white;
+  }
+
+  .hero__phrase {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .hero__gallery{
+    margin-top: -4rem;
+  }
+
+  /* Galería */
+  .gallery__img {
+    display: flex;
+    gap: 0.8rem;
+    overflow-x: auto;
+  }
+
+  .gallery__img img {
+    width: 150px;
+    height: auto;
+    flex-shrink: 0;
+  }
+
+  /* Purpose Section */
+  .main__purpose {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+    margin-top: -2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .purpose__line {
+    width: 8rem;
+  }
+
+  .purpose__title,
+  .purpose__definition {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+  }
+
+  /* Servicios */
+  .main__service {
+    padding: 2rem 1rem;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .service__product,
+  .service__element {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+  }
+
+  .product__title {
+    font-size: 2.5rem;
+    text-align: left;
+    padding: 0;
+  }
+
+  .product__locate {
+    font-size: 1rem;
+    justify-content: center;
+    margin-bottom: 1rem;
+    margin-left: 4.2rem;
+    gap: 0.5rem;
+  }
+
+  .product__image {
+    margin-right: -1rem;
+    text-align: right;
+  }
+
+  .image__service {
+    max-width: 100%;
+    width: 15rem;
+    height: auto;
+    border-radius: 1rem 0 0 1rem;
+  }
+
+  .elemnts__cards {
+    width: auto;
+    height: auto;
+    gap: 2rem;
+    justify-content: center;
+    margin-left: -0.1rem;
+    flex-wrap: wrap;
+
+  }
+
+  .cards__section{
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+    max-width: 500px;
+    margin: auto;
+    box-sizing: border-box;
+  }
+  .cards__section1 {
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+    max-width: 500px;
+    margin: auto;
+    box-sizing: border-box;
+    margin-right: -1rem;
+  }
+
+  .section__title {
+    width: 100%;
+    height: auto;
+    font-size: 2rem;
+    text-align: center;
+    margin-left: 0.3rem;
+  }
+
+  .section__p,
+  .section__p1 {
+    font-size: 1.7rem;
+    color: #4C4C4C;
+    width: 90%;
+    margin: 1rem auto;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .cards__fig,
+  .cards__fig1 {
+    width: 11rem;
+    height: 11rem;
+    margin: auto;
+  }
+
+  .section__img{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* sombra suave */
+  }
+
+  /* Testimonios */
+  .title__main--test {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+
+  .test__content {
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .testimonials__cards1,
+  .testimonials__cards2,
+  .testimonials__cards3 {
+    flex-direction: column;
+    height: 36rem;
+    text-align: center;
+    
+  }
+
+  .cards__img {
+    max-width: 13rem;
+    width: 15rem;
+    height: 17rem;
+    margin: 1rem auto 0;
+  }
+
+  .img__test{
+    width: 100%;
+  }
+
+  .test__client {
+    font-size: 1.3rem;
+    padding: 1rem;
+    line-height: 1.5;
+  }
+
+  /* Contacto */
+  .contact__form {
+    width: 90%;
+    padding: 2rem 1rem;
+    margin: auto;
+  }
+
+  .contact__form h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .form__cards,
+  .card__contact,
+  .card__btn {
+    width: 100%;
+  }
+
+  .card__contact input{
+    padding-left: 2.5rem;
+  }
+  .card__contact textarea {
+    padding-left: 2.5rem;
+    padding-top: 0.3rem;
+  }
+
+  .icon-user{
+     position: absolute;
+    left: 2.7rem;
+    margin-top: 1rem;
+  }
+  .icon-email{
+     position: absolute;
+    left: 2.7rem;
+    margin-top: 5rem;
+  }
+  .icon-phone{
+     position: absolute;
+    left: 2.7rem;
+    margin-top: 9rem;
+  }
+  .icon-msg {
+    position: absolute;
+    left: 2.7rem;
+    margin-top: 12.4rem;
+  }
+
+  /* Footer */
+  .footer__cards {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cards__first {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    
+  }
+
+  .footer__logo{
+    border: 1px solid white;
+  }
+
+  .footer__ser {
+    border-left: none;
+    border-bottom: 1px solid #fff;
+    padding-top: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .footer__line {
+    margin: 2rem auto;
+    width: 80%;
+  }
+
+  .footer__icons {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .footer__icons a {
+    text-decoration: none;
+  }
+
+  .fa-facebook-f,
+  .fa-tiktok {
+    width: 3rem;
+    height: 3rem;
+    font-size: 2rem;
+    color: #FFFFFF;
+    border: 1px solid;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease-in-out;
+  }
+
+  .fa-facebook-f:hover,
+  .fa-tiktok:hover {
+    background-color: #F5F5F5;
+    color: black;
+    transform: scale(1.05);
+  }
+
+  .security__p {
+    font-size: 1.1rem;
+  }
+}
